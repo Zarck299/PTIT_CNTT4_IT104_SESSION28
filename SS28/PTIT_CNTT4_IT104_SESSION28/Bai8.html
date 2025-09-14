@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myFilter(array, searchValue, callback) {
+            let result = [];
+            for (let i = 0; i < array.length; i++) {
+                if(myFilter(array[i], searchValue)){
+                    result.push(array[i]);
+                }
+            }
+            return result;
+        }
+        const numbers = [1,2,3,4,5,6,7,8,9];
+        function isEqual(element, value) {
+            return element === value
+        }
+        console.log(myFilter(numbers,2,isEqual));
+        console.log(myFilter(numbers, 10, isEqual));
+        
+    </script>
+</body>
+</html>

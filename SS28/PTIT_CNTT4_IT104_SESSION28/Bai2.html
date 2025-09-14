@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function delayedCallback(callback, time) {
+            setTimeout(() => {
+                callback(time)
+            }, time);
+        }
+        let time = +prompt("Nhập thời gian delay: ");
+        const test = (params) => {
+            console.log("Hàm gọi sau: ", params);
+            
+        }
+        delayedCallback(test,time)
+    </script>
+</body>
+</html>
